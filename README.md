@@ -82,6 +82,9 @@ The interactive dashboard provides insights into:
 - Revenue by Product Category
 - Customer Age Group Analysis
 - Subscription Status
+## Dashboard Preview
+
+![Customer Behavior Dashboard](Dashboard_Screenshot/Customer_Shopping_Dashboard.png.png)
 
 Interactive slicers allow users to explore the data based on different categories and customer segments.
 
